@@ -1,0 +1,32 @@
+DAY 1 - DATA QUALITY SUMMARY
+
+1. Total datasets received: 10
+
+2. Dataset inspection:
+   - Shape checked
+   - Data types checked
+   - Missing values checked
+   - Duplicate records checked
+
+3. Live NAV:
+   - HDFC Top 100 fetched
+   - Five additional schemes fetched
+
+4. Fund Master:
+   - Fund houses identified
+   - Categories identified
+   - Sub-categories identified
+   - Risk grades identified
+
+5. AMFI Code Validation:
+   - Total master codes:
+   - Total NAV codes:
+   - Matching codes:
+   - Missing codes:
+
+6. Anomalies:
+   - Mention identified issues here.
+
+7. Conclusion:
+   Data ingestion and initial data quality
+   validation completed.
